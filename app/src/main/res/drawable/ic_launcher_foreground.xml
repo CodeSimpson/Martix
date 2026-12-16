@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 等轴立方体：前 / 上 / 右三面 -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36,44 L72,44 L72,80 L36,80 Z" />
+    <path android:fillColor="#FFCFE6FF" android:pathData="M36,44 L54,28 L90,28 L72,44 Z" />
+    <path android:fillColor="#FFA8C9FF" android:pathData="M72,44 L90,28 L90,64 L72,80 Z" />
+</vector>
